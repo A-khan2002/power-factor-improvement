@@ -6,7 +6,7 @@ A low-voltage model of a transmission line. A NodeMCU measures the phase angle b
 
 *Photo of the prototype box. A name on the sheet is blurred.*
 
-**[Project page](https://a-khan2002.github.io/projects/power-factor-improvement/)** · Part of the [embedded projects collection](../README.md)
+**[Project page](https://a-khan2002.github.io/power-factor-improvement/)** · Part of the [embedded projects collection](https://github.com/A-khan2002/projects)
 
 > **Status:** The project notes report that the firmware compiles and its logic tests pass. It has **not yet been run on the finished hardware**, so check each output step by step.
 
